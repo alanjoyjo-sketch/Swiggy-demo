@@ -1,0 +1,51 @@
+.cities-section {
+  margin: 10px auto;
+  width: 80%;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin-top: 100px;
+}
+
+.cities-section h2 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1c1c1c;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.city-card {
+  border: 1px solid #e9e9eb;
+  border-radius: 12px;
+  padding: 25px 1px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+  color: #282c3f;
+  background-color: #fff;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.city-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.show-more {
+  color: #fc8019;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.arrow {
+  font-size: 18px;
+  transform: translateY(2px);
+}

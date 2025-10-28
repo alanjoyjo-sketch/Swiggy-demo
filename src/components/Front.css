@@ -1,0 +1,232 @@
+ .card-container {
+  display: flex;
+  height: 160vh;
+  background-color: orangered;
+  border: 2px;
+  width: 1650 px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-left: 100px;
+  margin-top: -550px;
+  padding: 2px;
+  color: white;
+  display: flex;
+  cursor: pointer;
+
+ }
+  
+#cap {
+  margin-left: 9px;
+  font-size: 25px;
+  font-weight: 700;
+  margin-top: 90px;
+  color: white;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  margin-left: 00px;
+}
+
+.cp,
+.cp1,
+.cp2,
+.cp3 {
+  color: white;
+  font-size: 15px;
+  font-family: 'Poppins', Arial, sans-serif;
+  cursor: pointer;
+  text-decoration: none;
+  width: 120px;
+  margin-top: -560px;
+  margin-left: 200px;
+}
+
+.cp { 
+         font-size: 15px;
+        display: flex;
+}
+.cp1 { margin-left: 30px; 
+  display: flex;
+}
+.cp2 {
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 4px 7px;
+  width: 110px;
+  height: 25px;
+   width: 80px;
+   margin-left: 10px;
+
+
+}
+.cp3 {
+  border-radius: 10px;
+  padding: 7px 14px;
+  background-color: black;
+  width: 50px;
+  display: flex;
+  margin-left: 20px;
+} 
+.Rimg{
+
+
+  display: flex;
+  margin-top: 150px;
+  margin-left: -110px;
+}
+.Limg{
+  margin-left: -1010px;
+  margin-top: 170px;
+  display: flex;
+}
+
+#heading {
+   margin-top: 150px;
+  color: white;
+  font-size: 35px;
+  margin-left: 20px;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-weight: 700; 
+}
+ 
+
+.location,
+.location1 {
+  border-radius: 20px;
+  border: 2px solid white;
+  height: 45px;
+  margin-top: 280px;
+  box-shadow: none;
+  font-size: 15px;
+ 
+ 
+}
+
+.location {
+  width: 240px;
+  margin-left: -597px;
+
+}
+  
+
+.location1 {
+  width: 330px;
+  margin-left: 20px;
+    display: flex;
+
+  
+}
+
+.location:focus,
+.location1:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+
+.delivery,
+.instamart,
+.dineout {
+  width: 250px;
+  height: 260px;
+  border: 2px solid white;
+  border-radius: 30px;
+  background-color: white;
+  transition: transform 0.2s;
+  position: relative;
+
+}  .delivery:hover,
+.instamart:hover,
+.dineout:hover {
+  transform: scale(1.1);
+}
+
+.delivery {
+
+ font-size: 10px;
+ font-weight: 100;
+ margin-top: 400px;
+ margin-left: -700px;
+
+}
+#rest {
+  font-size: 20px;
+  color: #8a8a8a;
+  font-weight: 500;
+  margin-top: -22px;
+  font-family: 'Inter', sans-serif;
+  margin-left: 18px;
+}
+
+.offer-text {
+  background-color: #ffdabf;
+  color: orange;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-top: -12px;
+  font-family: 'Inter', sans-serif;
+  margin-left: 10px;
+}
+.Del{
+
+  margin-left: 172px;
+  margin-top: 31px;
+
+}
+#del {
+  font-size: 27px;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-weight: 750;
+  margin-left: 18px;
+}
+ 
+.instamart { 
+  margin-left: 30px;
+  margin-top: 400px;
+
+
+}
+
+.dineout { margin-top: 400px;
+
+  
+margin-left: 30px;
+
+}
+
+
+
+
+.Imart{
+ margin-left: 152px;
+  margin-top: 11px;
+
+}
+ 
+.Arrow{
+ margin-top: 50px;
+ margin-left: 20px;
+
+}
+.Dout{
+   margin-left: 152px;
+  margin-top: 11px;
+}
+.border {
+  background-color: white;
+  height: 20px;
+  width: 870px;
+  margin-top: 700px;
+  margin-left: -850px;
+  border-radius: 30px;
+}  
+
+

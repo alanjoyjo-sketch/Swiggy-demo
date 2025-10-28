@@ -1,0 +1,126 @@
+
+
+
+#food{
+  margin-top: 100px;
+  margin-left: 140px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.Biriyani{
+  margin-top: 50px;
+
+    margin-left: 120px;
+    cursor: pointer;
+
+}
+
+.Shawarma{
+  
+    margin-top: -160px;
+    margin-left: 320px;
+        cursor: pointer;
+
+
+}
+
+
+
+#name{
+
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 5px;
+  margin-left: 17px;
+
+}
+
+#Shawarma{
+
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 5px;
+  margin-left: 5px;
+
+}
+
+.Burger{
+  
+    margin-top: -155px;
+    margin-left: 520px;
+        cursor: pointer;
+
+
+}
+
+
+.Dosha{
+  
+    margin-top: -165px;
+    margin-left: 720px;
+        cursor: pointer;
+
+
+}
+
+.Shake{
+  
+    margin-top: -165px;
+    margin-left: 890px;
+        cursor: pointer;
+
+
+}
+
+
+#Shake{
+
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 5px;
+  margin-left: 25px;
+
+}
+
+
+.Cake{
+  
+    margin-top:  50px;
+    margin-left: 120px;
+    cursor: pointer;
+
+}
+
+.Porrota{
+  
+    margin-top:  -150px;
+    margin-left: 320px;
+    cursor: pointer;
+
+}
+
+.Potichoru{
+  
+    margin-top:  -160px;
+    margin-left: 520px;
+    cursor: pointer;
+
+}
+
+
+.Pizza{
+  
+    margin-top:  -160px;
+    margin-left: 725px;
+    cursor: pointer;
+
+}
+
+
+.Tea{
+  
+    margin-top:  -160px;
+    margin-left: 920px;
+    cursor: pointer;
+
+}

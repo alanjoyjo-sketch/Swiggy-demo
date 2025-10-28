@@ -1,0 +1,94 @@
+#Discover{
+  margin-top: 70px;
+  margin-left: 110px;
+}
+
+
+.Res1{
+
+ border: 2px solid whitesmoke;
+border-radius: 15px;
+  margin-left: 100px;
+  width: 250px;
+  background-color: white;
+  cursor: pointer;
+  margin-top: 30px;
+    height: 320px;
+
+
+}
+#prize{
+
+  font-size: 13px;
+  margin-left: 160px;
+  margin-top: -34px;
+}
+
+#place{
+font-size: 13px;
+margin-left: 12px;
+}
+
+#km{
+
+  font-size: 13px;
+  margin-left: 190px;
+  margin-top: -34px;
+}
+
+.Offer{
+
+  font-size: 13px;
+ 
+ border: 2px;
+border-radius: 15px;
+background-color: green;
+color: white;
+height: 30px;
+font-weight: 700;
+ 
+}
+
+.Bankoff{
+
+  font-size: 13px;
+ 
+ border: 2px;
+border-radius: 10px;
+background-color: lightgreen;
+color: green;
+height: 30px;
+font-weight: 700;
+ 
+}
+
+
+
+
+.Res2{
+
+ border: 2px solid whitesmoke;
+border-radius: 15px;
+  margin-left: 430px;
+  width: 250px;
+  background-color: white;
+  cursor: pointer;
+  margin-top: -324px;
+  height: 280px;
+
+
+}
+
+.Res3{
+
+ border: 2px solid whitesmoke;
+border-radius: 15px;
+  margin-left: 730px;
+  width: 250px;
+  background-color: white;
+  cursor: pointer;
+  margin-top: -287px;
+  height: 280px;
+
+
+}

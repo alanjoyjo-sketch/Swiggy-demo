@@ -1,0 +1,131 @@
+#head{
+ 
+   margin-top: 80px;
+   margin-left: 100px;
+
+}
+
+
+
+
+.Veg{
+
+  width: 130px;
+  height: 160px;
+  margin-top: 50px;
+  margin-left: 100px;
+  background-color: whitesmoke;
+  cursor: pointer;
+}
+#caption{
+margin-left: 135px;
+font-size: 20px;
+font-weight: 600;
+margin-top: 2px;
+
+}
+#getables{
+  margin-left: 110px;
+font-size: 20px;
+font-weight: 600;
+margin-top: -30px;
+
+}
+
+.Coconut{
+ 
+  margin-left: 150px;
+  margin-top: -115px;
+  cursor: pointer;
+
+}
+
+#Fresh{
+
+  margin-left: 310px;
+font-size: 20px;
+font-weight: 600;
+margin-top: 2px;
+}
+
+#Fruits{
+    margin-left: 367px;
+font-size: 20px;
+font-weight: 600;
+margin-top: -50px;
+}
+
+
+
+.Bread{
+ 
+  margin-left: 500px;
+  margin-top: -215px;
+  cursor: pointer;
+
+}
+
+#Bread{
+
+  margin-left: 510px;
+font-size: 20px;
+font-weight: 600;
+margin-top: 2px;
+}
+
+#Eggs{
+    margin-left: 520px;
+font-size: 20px;
+font-weight: 600;
+margin-top: -25px;
+}
+
+
+
+.Rice{
+ 
+  margin-left: 690px;
+  margin-top: -235px;
+  cursor: pointer;
+
+}
+
+#Rice{
+
+  margin-left: 700px;
+font-size: 20px;
+font-weight: 600;
+margin-top: 2px;
+}
+
+#Dal{
+    margin-left: 740px;
+font-size: 20px;
+font-weight: 600;
+margin-top: -25px;
+}
+
+
+
+.Dry{
+ 
+  margin-left: 870px;
+  margin-top: -250px;
+  cursor: pointer;
+
+}
+
+#Dry{
+
+  margin-left: 850px;
+font-size: 20px;
+font-weight: 600;
+margin-top: 2px;
+}
+
+#Masala{
+    margin-left: 880px;
+font-size: 20px;
+font-weight: 600;
+margin-top: -25px;
+}
