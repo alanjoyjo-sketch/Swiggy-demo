@@ -1,12 +1,13 @@
+
 .cities-section {
-  margin: 10px auto;
-  width: 80%;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  margin-top: 100px;
+  margin: 60px auto;
+  width: 85%;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
 }
 
 .cities-section h2 {
-  font-size: 25px;
+  font-size: 26px;
   font-weight: 700;
   margin-bottom: 30px;
   color: #1c1c1c;
@@ -14,25 +15,24 @@
 
 .cities-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
 }
 
 .city-card {
   border: 1px solid #e9e9eb;
   border-radius: 12px;
-  padding: 25px 1px;
-  text-align: center;
+  padding: 18px 8px;
+  background: white;
   font-weight: 600;
   font-size: 15px;
   color: #282c3f;
-  background-color: #fff;
-  box-shadow: 0 0 2px rgba(0, 0, 0, 0.05);
-  cursor: pointer;
   transition: all 0.2s ease;
+  cursor: pointer;
 }
 
 .city-card:hover {
+  background-color: #fff8f3;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
@@ -48,4 +48,26 @@
 .arrow {
   font-size: 18px;
   transform: translateY(2px);
+}
+
+@media (max-width: 768px) {
+  .cities-section h2 {
+    font-size: 22px;
+  }
+  .city-card {
+    font-size: 14px;
+    padding: 15px 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cities-section {
+    width: 95%;
+  }
+  .cities-section h2 {
+    font-size: 20px;
+  }
+  .city-card {
+    font-size: 13px;
+  }
 }

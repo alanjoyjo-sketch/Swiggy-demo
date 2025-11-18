@@ -9,7 +9,7 @@ function App() {
   return(
 
   <div>
-     <Router>
+     {/* <Router>
        <Routes>
           <Route path="/" element={<Front />} />
    <Route path="/signin" element={<h1>Sign In Page</h1>} />
@@ -17,14 +17,14 @@ function App() {
  
  
        </Routes>
-     </Router>
-    
- 
-    <Fooditems/>
+     </Router> 
+      */}
+      <Front/>
+ <Fooditems/>
     <Shopgroceries/>
     <Resturants/>
     <Download/>
-    <Citylist/>
+    <Citylist/> 
  
   </div>
  

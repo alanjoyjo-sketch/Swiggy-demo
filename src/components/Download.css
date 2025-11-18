@@ -1,25 +1,63 @@
-.Getapp{
-
+.Getapp {
   background-color: black;
-  margin-top:100px;
   color: white;
-  height: 200px;
+  text-align: center;
+  padding: 50px 20px;
+  font-family: "Poppins", sans-serif;
 }
-.qrcode
-{
- 
-margin-left: 55%;
-margin-top: -120px;
-}
-#pp{
-  padding-top: 30px;
-  margin-left: 100px;
-  font-size: 30px;
-}
-#offers{
 
-  margin-left: 100px;
-  margin-top: -10px;
+
+#pp {
+  font-size: 28px;
+  font-weight: 700;
+  margin-left: -400px;
+}
+
+#offers {
+  margin-top: 7px;
   color: gray;
-  font-size: 12px;
+  font-size: 14px;
+  margin-left: -370px;
+}
+
+.qrcode {
+  margin-top: -175px;
+  width: 400px;
+  height: auto;
+  transition: transform 0.3s ease;
+  margin-left: 480px;
+  
+}
+
+.qrcode:hover {
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  #pp {
+    font-size: 22px;
+    margin-left: -250px;
+    
+  }
+  #offers {
+    font-size: 13px;
+    margin-left: -180PX;
+  }
+  .qrcode {
+    width: 200px;
+    margin-left: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  #pp {
+    font-size: 20px;
+  }
+  #offers {
+    font-size: 12px;
+  }
+  .qrcode {
+    width: 160px;
+  }
 }
