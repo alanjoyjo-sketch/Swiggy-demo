@@ -1,94 +1,184 @@
-#Discover{
+#Discover {
   margin-top: 70px;
   margin-left: 110px;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.restaurant-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  margin: 40px auto;
+  width: 85%;
+}
+
+.Res-card {
+  border: 2px solid whitesmoke;
+  border-radius: 15px;
+  background-color: white;
+  cursor: pointer;
+  height: 320px;
+  width: 250px;
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Res-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.Res-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.Res-card p {
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+#prize {
+  font-size: 13px;
+  text-align: right;
+  color: #444;
+}
+
+.Offer {
+  font-size: 13px;
+  border-radius: 15px;
+  background-color: green;
+  color: white;
+  font-weight: 700;
+  padding: 6px;
+  margin-top: 8px;
+}
+
+.Bankoff {
+  font-size: 13px;
+  border-radius: 10px;
+  background-color: lightgreen;
+  color: green;
+  font-weight: 700;
+  padding: 6px;
+  margin-top: 6px;
+}
+
+@media (max-width: 1024px) {
+  #Discover {
+    margin-left: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  #Discover {
+    margin-left: 20px;
+    font-size: 20px;
+  }
+  .Res-card {
+    width: 220px;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  #Discover {
+    text-align: center;
+    margin-left: 0;
+  }
+  .restaurant-section {
+    width: 95%;
+    gap: 15px;
+  }
+  .Res-card {
+    width: 100%;
+  }
 }
 
 
-.Res1{
 
- border: 2px solid whitesmoke;
-border-radius: 15px;
+
+
+
+
+
+
+.Shop {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#head {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: left;
   margin-left: 100px;
-  width: 250px;
-  background-color: white;
+}
+
+.grocery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  margin: 0 auto;
+  width: 85%;
+}
+
+.grocery-card {
+  background-color: whitesmoke;
+  border-radius: 10px;
+  padding: 10px;
   cursor: pointer;
-  margin-top: 30px;
-    height: 320px;
-
-
-}
-#prize{
-
-  font-size: 13px;
-  margin-left: 160px;
-  margin-top: -34px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-#place{
-font-size: 13px;
-margin-left: 12px;
+.grocery-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 }
 
-#km{
-
-  font-size: 13px;
-  margin-left: 190px;
-  margin-top: -34px;
+.grocery-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
 }
 
-.Offer{
-
-  font-size: 13px;
- 
- border: 2px;
-border-radius: 15px;
-background-color: green;
-color: white;
-height: 30px;
-font-weight: 700;
- 
+.grocery-card p {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 600;
 }
 
-.Bankoff{
-
-  font-size: 13px;
- 
- border: 2px;
-border-radius: 10px;
-background-color: lightgreen;
-color: green;
-height: 30px;
-font-weight: 700;
- 
+@media (max-width: 1024px) {
+  #head {
+    margin-left: 40px;
+  }
 }
 
-
-
-
-.Res2{
-
- border: 2px solid whitesmoke;
-border-radius: 15px;
-  margin-left: 430px;
-  width: 250px;
-  background-color: white;
-  cursor: pointer;
-  margin-top: -324px;
-  height: 280px;
-
-
+@media (max-width: 768px) {
+  #head {
+    text-align: center;
+    margin-left: 0;
+    font-size: 22px;
+  }
+  .grocery-grid {
+    width: 90%;
+  }
 }
 
-.Res3{
-
- border: 2px solid whitesmoke;
-border-radius: 15px;
-  margin-left: 730px;
-  width: 250px;
-  background-color: white;
-  cursor: pointer;
-  margin-top: -287px;
-  height: 280px;
-
-
+@media (max-width: 480px) {
+  #head {
+    font-size: 20px;
+  }
+  .grocery-card img {
+    height: 120px;
+  }
+  .grocery-card p {
+    font-size: 14px;
+  }
 }
